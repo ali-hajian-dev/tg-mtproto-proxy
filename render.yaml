@@ -1,7 +1,5 @@
 services:
   - type: web
-    name: tg-mtproto
+    name: tg-mtproto-ali
     runtime: docker
     plan: free
-    dockerfilePath: ./Dockerfile
-    healthCheckPath: "/"
